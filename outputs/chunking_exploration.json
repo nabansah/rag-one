@@ -1,0 +1,86 @@
+{
+  "size_256_overlap_0": {
+    "chunk_size": 256,
+    "chunk_overlap": 0,
+    "total_chunks": 416,
+    "sample_chunks": [
+      {
+        "index": 0,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 247,
+        "content_preview": "UNITED STATES \nSECURITIES AND EXCHANGE COMMISSION \nWashington, D.C. 20549 \nForm 10-K \nAnnual Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 \nFor the fiscal year ended December 31, 2025 Commission File Number 001-2979"
+      },
+      {
+        "index": 1,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 203,
+        "content_preview": "WELLS FARGO & COMPANY \n(Exact name of registrant as specified in its charter) \nDelaware No. 41-0449260 \n(State or other jurisdiction of incorporation or organization) (I.R.S. Employer Identification No.)"
+      },
+      {
+        "index": 2,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 239,
+        "content_preview": "333 Market Street, San Francisco, California 94105 \n(Address of principal executive offices) (Zip code) \nRegistrant\u2019s telephone number, including area code: 415-371-2921 \nSecurities registered pursuant to Section 12(b) of the Act: \nName of"
+      }
+    ]
+  },
+  "size_512_overlap_64": {
+    "chunk_size": 512,
+    "chunk_overlap": 64,
+    "total_chunks": 209,
+    "sample_chunks": [
+      {
+        "index": 0,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 504,
+        "content_preview": "UNITED STATES \nSECURITIES AND EXCHANGE COMMISSION \nWashington, D.C. 20549 \nForm 10-K \nAnnual Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 \nFor the fiscal year ended December 31, 2025 Commission File Number 001-2979 \nWELLS FARGO & COMPANY \n(Exact name of registrant as"
+      },
+      {
+        "index": 1,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 471,
+        "content_preview": "333 Market Street, San Francisco, California 94105 \n(Address of principal executive offices) (Zip code) \nRegistrant\u2019s telephone number, including area code: 415-371-2921 \nSecurities registered pursuant to Section 12(b) of the Act: \nName of \nTitle of Each Class \nTrading\nSymbols \nEach Exchange on\nWhic"
+      },
+      {
+        "index": 2,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 431,
+        "content_preview": "Depositary Shares, each representing a 1/1000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Y WFC.PRY NYSE \nDepositary Shares, each representing a 1/1000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Z WFC.PRZ NYSE \nDepositary S"
+      }
+    ]
+  },
+  "size_1024_overlap_100": {
+    "chunk_size": 1024,
+    "chunk_overlap": 100,
+    "total_chunks": 105,
+    "sample_chunks": [
+      {
+        "index": 0,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 925,
+        "content_preview": "UNITED STATES \nSECURITIES AND EXCHANGE COMMISSION \nWashington, D.C. 20549 \nForm 10-K \nAnnual Report Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 \nFor the fiscal year ended December 31, 2025 Commission File Number 001-2979 \nWELLS FARGO & COMPANY \n(Exact name of registrant as"
+      },
+      {
+        "index": 1,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 984,
+        "content_preview": "(NYSE) \n7.5% Non-Cumulative Perpetual Convertible Class A Preferred Stock, Series L WFC.PRL NYSE \nDepositary Shares, each representing a 1/1000th interest in a share of Non-Cumulative Perpetual Class A Preferred Stock, Series Y WFC.PRY NYSE \nDepositary Shares, each representing a 1/1000th interest i"
+      },
+      {
+        "index": 2,
+        "source": "C:\\Users\\naban\\src\\rag-one\\src\\data\\10k.pdf",
+        "page": 0,
+        "content_length": 891,
+        "content_preview": "Securities registered pursuant to Section 12(g) of the Act: \nDividend Equalization Preferred Shares, no par value \nIndicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act. Yes \u00a8 No \u00fe\nIndicate by check mark if the registrant is not requir"
+      }
+    ]
+  }
+}

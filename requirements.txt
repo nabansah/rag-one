@@ -2,26 +2,25 @@
 langchain
 langchain-core
 langchain_community
+langchain-text-splitters
 
 # OpenAI Integration
 langchain-openai
 openai
-
-# Anthropic Integration
-langchain-anthropic
-
-# Google Gemini (PaLM) Integration
-langchain-google-genai
-google-generativeai
-
-# Hugging Face Integration
-langchain-huggingface
-transformers
-huggingface-hub
 
 # Environment Variable Management
 python-dotenv
 
 # Machine Learning Utilities
 numpy
-scikit-learn
+
+# Vector Database & Retrieval
+chromadb
+langchain-chroma
+rank-bm25
+sentence-transformers
+
+# Utilities
+pydantic
+pypdf
+streamlit
