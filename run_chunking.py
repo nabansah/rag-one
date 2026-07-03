@@ -8,14 +8,14 @@ if __name__ == "__main__":
     docs = load_pdfs(PDF_DIR)
     print(f"Loaded {len(docs)} pages total\n")
 
-    # print(f"Chunking documents (size={1024}, overlap={100})...")
-    # chunks = chunk_documents(docs, chunk_size=1024, chunk_overlap=100)
+    print(f"Chunking documents (size={1024}, overlap={100})...")
+    chunks = chunk_documents(docs, chunk_size=1024, chunk_overlap=100)
 
     # print(f"Chunking documents (size={256}, overlap={25})...")
     # chunks = chunk_documents(docs, chunk_size=256, chunk_overlap=25)
 
-    print(f"Chunking documents (size={2046}, overlap={256})...")
-    chunks = chunk_documents(docs, chunk_size=2046, chunk_overlap=256)
+    # print(f"Chunking documents (size={2046}, overlap={256})...")
+    # chunks = chunk_documents(docs, chunk_size=2046, chunk_overlap=256)
 
 
     print(f"Created {len(chunks)} chunks\n")
