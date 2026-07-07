@@ -1,0 +1,339 @@
+========================================================================================================================
+HYBRID RETRIEVER (RRF) COMPARISON: BM25 + Vector Search Fusion
+========================================================================================================================
+Total chunks: 105
+Top-k per retriever before fusion: 15
+RRF parameter (k): 60
+
+
+========================================================================================================================
+Query 1: machine learning algorithms
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 13
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0307 [p.1] 10k.pdf (chunk 11)
+   effective risk management and discourages imprudent or  excessive risk-taking.  • Attract and retain...
+2. [BM25] score=0.0161 [p.20] 10k.pdf (chunk 103)
+   SIGNATURES  Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 19...
+3. [BM25] score=0.0159 [p.19] 10k.pdf (chunk 102)
+   Company’s Annual Report on Form 10-K for the year ended December 31, 2023.  101.SCH XBRL Taxonomy Ex...
+4. [Vector] score=0.0159 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+5. [BM25] score=0.0156 [p.19] 10k.pdf (chunk 101)
+   24 Powers of Attorney. Filed herewith.  31(a) Certification of principal executive officer pursuant ...
+6. [BM25] score=0.0154 [p.19] 10k.pdf (chunk 100)
+   Exhibit  Number  Description Location  13 2025 Annual Report to Shareholders. Filed herewith.  19(a)...
+7. [BM25] score=0.0152 [p.18] 10k.pdf (chunk 99)
+   Addendum thereto dated April 20, 1994, and Amendment 2008-1  Incorporated by reference to Exhibit 10...
+8. [Vector] score=0.0152 [p.1] 10k.pdf (chunk 12)
+   risk and regulatory compliance training, leadership and  professional development, and early talent ...
+9. [BM25] score=0.0149 [p.18] 10k.pdf (chunk 98)
+   year ended December 31, 2018.  Amendment to Wachovia Corporation Savings Restoration Plan, effective...
+10. [BM25] score=0.0147 [p.18] 10k.pdf (chunk 97)
+   Plan.  Incorporated by reference to Exhibit 10(b) to Wachovia Corporation’s Current Report on Form 8...
+11. [BM25] score=0.0145 [p.20] 10k.pdf (chunk 104)
+   (Principal Accounting Officer)  February 24, 2026  The Directors of Wells Fargo & Company listed bel...
+12. [Vector] score=0.0145 [p.6] 10k.pdf (chunk 52)
+   these requirements, consumers have the option to opt out from  affiliated companies sharing certain ...
+13. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 1
+
+========================================================================================================================
+Query 2: how do neural networks work
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 12
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0313 [p.1] 10k.pdf (chunk 12)
+   risk and regulatory compliance training, leadership and  professional development, and early talent ...
+2. [BM25 + Vector] score=0.0299 [p.1] 10k.pdf (chunk 9)
+   segments for management reporting purposes: Consumer  Banking and Lending; Commercial Banking; Corpo...
+3. [BM25] score=0.0164 [p.4] 10k.pdf (chunk 34)
+   operations and management, asset quality, interest rate  exposure, executive compensation and risk m...
+4. [BM25] score=0.0159 [p.2] 10k.pdf (chunk 15)
+   services are accessed, offered, and delivered. These advances,  together with an evolving regulatory...
+5. [Vector] score=0.0159 [p.1] 10k.pdf (chunk 11)
+   effective risk management and discourages imprudent or  excessive risk-taking.  • Attract and retain...
+6. [BM25] score=0.0156 [p.7] 10k.pdf (chunk 56)
+   issue a report on our internal control over financial reporting.  USA PATRIOT Act  The Uniting and S...
+7. [BM25] score=0.0152 [p.3] 10k.pdf (chunk 22)
+   that are financial in nature. “Financial in nature” activities include  securities underwriting, dea...
+8. [BM25] score=0.0149 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+9. [BM25] score=0.0147 [p.5] 10k.pdf (chunk 39)
+   desirable strategy under its implementation of the orderly  liquidation authority, but not all aspec...
+10. [BM25] score=0.0145 [p.6] 10k.pdf (chunk 51)
+   on deposits. The policies of the FRB may have a material effect  on our business, results of operati...
+11. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+12. [Vector] score=0.0143 [p.1] 10k.pdf (chunk 10)
+   an environment that welcomes people from different  backgrounds and with different experiences.  At ...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 2
+
+========================================================================================================================
+Query 3: data science techniques
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 13
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0315 [p.6] 10k.pdf (chunk 52)
+   these requirements, consumers have the option to opt out from  affiliated companies sharing certain ...
+2. [BM25] score=0.0161 [p.20] 10k.pdf (chunk 103)
+   SIGNATURES  Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 19...
+3. [BM25] score=0.0159 [p.19] 10k.pdf (chunk 102)
+   Company’s Annual Report on Form 10-K for the year ended December 31, 2023.  101.SCH XBRL Taxonomy Ex...
+4. [Vector] score=0.0159 [p.6] 10k.pdf (chunk 51)
+   on deposits. The policies of the FRB may have a material effect  on our business, results of operati...
+5. [BM25] score=0.0156 [p.19] 10k.pdf (chunk 101)
+   24 Powers of Attorney. Filed herewith.  31(a) Certification of principal executive officer pursuant ...
+6. [BM25] score=0.0154 [p.19] 10k.pdf (chunk 100)
+   Exhibit  Number  Description Location  13 2025 Annual Report to Shareholders. Filed herewith.  19(a)...
+7. [BM25] score=0.0152 [p.18] 10k.pdf (chunk 99)
+   Addendum thereto dated April 20, 1994, and Amendment 2008-1  Incorporated by reference to Exhibit 10...
+8. [BM25] score=0.0149 [p.18] 10k.pdf (chunk 98)
+   year ended December 31, 2018.  Amendment to Wachovia Corporation Savings Restoration Plan, effective...
+9. [BM25] score=0.0147 [p.18] 10k.pdf (chunk 97)
+   Plan.  Incorporated by reference to Exhibit 10(b) to Wachovia Corporation’s Current Report on Form 8...
+10. [BM25] score=0.0145 [p.20] 10k.pdf (chunk 104)
+   (Principal Accounting Officer)  February 24, 2026  The Directors of Wells Fargo & Company listed bel...
+11. [Vector] score=0.0145 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+12. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+13. [Vector] score=0.0143 [p.4] 10k.pdf (chunk 33)
+   and unsecured long-term debt, often referred to as total loss  absorbing capacity, for purposes of r...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 1
+
+========================================================================================================================
+Query 4: information retrieval methods
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 11
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0317 [p.6] 10k.pdf (chunk 51)
+   on deposits. The policies of the FRB may have a material effect  on our business, results of operati...
+2. [BM25 + Vector] score=0.0308 [p.9] 10k.pdf (chunk 64)
+   CONDITION AND RESULTS OF  OPERATIONS  Information in response to this Item 7 can be found in the  20...
+3. [BM25 + Vector] score=0.0304 [p.7] 10k.pdf (chunk 58)
+   would have on our business, results of operations or financial  condition.  ADDITIONAL INFORMATION  ...
+4. [BM25] score=0.0164 [p.6] 10k.pdf (chunk 50)
+   the particular banks involved.  Fiscal and Monetary Policies  Our business and earnings are affected...
+5. [BM25] score=0.0154 [p.6] 10k.pdf (chunk 52)
+   these requirements, consumers have the option to opt out from  affiliated companies sharing certain ...
+6. [BM25] score=0.0152 [p.5] 10k.pdf (chunk 45)
+   Parent’s subsidiary banks to pay dividends in the future is  currently, and could be further, influe...
+7. [BM25] score=0.0149 [p.1] 10k.pdf (chunk 9)
+   segments for management reporting purposes: Consumer  Banking and Lending; Commercial Banking; Corpo...
+8. [BM25] score=0.0147 [p.9] 10k.pdf (chunk 62)
+   PART II  ITEM 5. MARKET FOR REGISTRANT’S  COMMON EQUITY, RELATED  STOCKHOLDER MATTERS AND  ISSUER PU...
+9. [BM25] score=0.0145 [p.4] 10k.pdf (chunk 35)
+   capital to continue to operate during periods of adverse  economic and financial conditions.  For ad...
+10. [Vector] score=0.0145 [p.8] 10k.pdf (chunk 61)
+   leased properties and may determine from time to time that  certain of our properties are no longer ...
+11. [BM25] score=0.0143 [p.2] 10k.pdf (chunk 16)
+   depository institutions and bank holding companies (BHCs) is  intended to protect depositors, the fe...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 3
+
+========================================================================================================================
+Query 5: artificial intelligence applications
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 13
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0323 [p.7] 10k.pdf (chunk 56)
+   issue a report on our internal control over financial reporting.  USA PATRIOT Act  The Uniting and S...
+2. [BM25] score=0.0161 [p.3] 10k.pdf (chunk 24)
+   performance is also considered by regulators in reviewing  applications to establish bank branches. ...
+3. [BM25] score=0.0159 [p.19] 10k.pdf (chunk 102)
+   Company’s Annual Report on Form 10-K for the year ended December 31, 2023.  101.SCH XBRL Taxonomy Ex...
+4. [BM25] score=0.0156 [p.20] 10k.pdf (chunk 103)
+   SIGNATURES  Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 19...
+5. [BM25] score=0.0154 [p.19] 10k.pdf (chunk 100)
+   Exhibit  Number  Description Location  13 2025 Annual Report to Shareholders. Filed herewith.  19(a)...
+6. [BM25] score=0.0152 [p.18] 10k.pdf (chunk 99)
+   Addendum thereto dated April 20, 1994, and Amendment 2008-1  Incorporated by reference to Exhibit 10...
+7. [Vector] score=0.0152 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+8. [BM25] score=0.0149 [p.18] 10k.pdf (chunk 98)
+   year ended December 31, 2018.  Amendment to Wachovia Corporation Savings Restoration Plan, effective...
+9. [BM25] score=0.0147 [p.19] 10k.pdf (chunk 101)
+   24 Powers of Attorney. Filed herewith.  31(a) Certification of principal executive officer pursuant ...
+10. [BM25] score=0.0145 [p.20] 10k.pdf (chunk 104)
+   (Principal Accounting Officer)  February 24, 2026  The Directors of Wells Fargo & Company listed bel...
+11. [Vector] score=0.0145 [p.7] 10k.pdf (chunk 54)
+   businesses and products, including mortgage lending and  servicing, fair lending requirements, and a...
+12. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+13. [Vector] score=0.0143 [p.6] 10k.pdf (chunk 53)
+   protection laws and regulations. In particular, the CFPB  implements and enforces regulations design...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 1
+
+========================================================================================================================
+Query 6: deep learning frameworks
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 14
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25] score=0.0164 [p.1] 10k.pdf (chunk 11)
+   effective risk management and discourages imprudent or  excessive risk-taking.  • Attract and retain...
+2. [BM25] score=0.0161 [p.20] 10k.pdf (chunk 103)
+   SIGNATURES  Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 19...
+3. [BM25] score=0.0159 [p.19] 10k.pdf (chunk 102)
+   Company’s Annual Report on Form 10-K for the year ended December 31, 2023.  101.SCH XBRL Taxonomy Ex...
+4. [Vector] score=0.0159 [p.1] 10k.pdf (chunk 12)
+   risk and regulatory compliance training, leadership and  professional development, and early talent ...
+5. [BM25] score=0.0156 [p.19] 10k.pdf (chunk 101)
+   24 Powers of Attorney. Filed herewith.  31(a) Certification of principal executive officer pursuant ...
+6. [BM25] score=0.0154 [p.19] 10k.pdf (chunk 100)
+   Exhibit  Number  Description Location  13 2025 Annual Report to Shareholders. Filed herewith.  19(a)...
+7. [BM25] score=0.0152 [p.18] 10k.pdf (chunk 99)
+   Addendum thereto dated April 20, 1994, and Amendment 2008-1  Incorporated by reference to Exhibit 10...
+8. [Vector] score=0.0152 [p.4] 10k.pdf (chunk 33)
+   and unsecured long-term debt, often referred to as total loss  absorbing capacity, for purposes of r...
+9. [BM25] score=0.0149 [p.18] 10k.pdf (chunk 98)
+   year ended December 31, 2018.  Amendment to Wachovia Corporation Savings Restoration Plan, effective...
+10. [BM25] score=0.0147 [p.18] 10k.pdf (chunk 97)
+   Plan.  Incorporated by reference to Exhibit 10(b) to Wachovia Corporation’s Current Report on Form 8...
+11. [BM25] score=0.0145 [p.20] 10k.pdf (chunk 104)
+   (Principal Accounting Officer)  February 24, 2026  The Directors of Wells Fargo & Company listed bel...
+12. [Vector] score=0.0145 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+13. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+14. [Vector] score=0.0143 [p.7] 10k.pdf (chunk 57)
+   acquisition.  Future Legislation or Regulation  Economic, market and political conditions during the...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 0
+
+========================================================================================================================
+Query 7: training and optimization
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 12
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25 + Vector] score=0.0317 [p.1] 10k.pdf (chunk 11)
+   effective risk management and discourages imprudent or  excessive risk-taking.  • Attract and retain...
+2. [BM25 + Vector] score=0.0299 [p.2] 10k.pdf (chunk 15)
+   services are accessed, offered, and delivered. These advances,  together with an evolving regulatory...
+3. [BM25] score=0.0164 [p.1] 10k.pdf (chunk 8)
+   small business lending. In addition, we provide personalized  wealth management, brokerage, financia...
+4. [BM25] score=0.0161 [p.7] 10k.pdf (chunk 54)
+   businesses and products, including mortgage lending and  servicing, fair lending requirements, and a...
+5. [BM25] score=0.0156 [p.2] 10k.pdf (chunk 14)
+   significantly change the competitive environment in which we  conduct business. The financial servic...
+6. [BM25] score=0.0152 [p.4] 10k.pdf (chunk 32)
+   manage and control their risk-taking activities. The guidelines  also formalize roles and responsibi...
+7. [Vector] score=0.0152 [p.1] 10k.pdf (chunk 12)
+   risk and regulatory compliance training, leadership and  professional development, and early talent ...
+8. [BM25] score=0.0149 [p.4] 10k.pdf (chunk 31)
+   prudential requirements for large BHCs like Wells Fargo  regarding risk-based capital and leverage, ...
+9. [BM25] score=0.0147 [p.1] 10k.pdf (chunk 7)
+   of the Company’s assets.  Our annual reports on Form 10-K, quarterly reports on  Form 10-Q, current ...
+10. [BM25] score=0.0145 [p.1] 10k.pdf (chunk 10)
+   an environment that welcomes people from different  backgrounds and with different experiences.  At ...
+11. [BM25] score=0.0143 [p.1] 10k.pdf (chunk 9)
+   segments for management reporting purposes: Consumer  Banking and Lending; Commercial Banking; Corpo...
+12. [Vector] score=0.0143 [p.7] 10k.pdf (chunk 56)
+   issue a report on our internal control over financial reporting.  USA PATRIOT Act  The Uniting and S...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 2
+
+========================================================================================================================
+Query 8: natural language processing
+========================================================================================================================
+
+Metadata:
+  BM25 results: 10
+  Vector results: 10
+  Fused results: 14
+
+--- Fused Results (Ranked by RRF Score) ---
+1. [BM25] score=0.0164 [p.20] 10k.pdf (chunk 104)
+   (Principal Accounting Officer)  February 24, 2026  The Directors of Wells Fargo & Company listed bel...
+2. [BM25] score=0.0161 [p.20] 10k.pdf (chunk 103)
+   SIGNATURES  Pursuant to the requirements of Section 13 or 15(d) of the Securities Exchange Act of 19...
+3. [BM25] score=0.0159 [p.19] 10k.pdf (chunk 102)
+   Company’s Annual Report on Form 10-K for the year ended December 31, 2023.  101.SCH XBRL Taxonomy Ex...
+4. [Vector] score=0.0159 [p.7] 10k.pdf (chunk 56)
+   issue a report on our internal control over financial reporting.  USA PATRIOT Act  The Uniting and S...
+5. [BM25] score=0.0156 [p.19] 10k.pdf (chunk 101)
+   24 Powers of Attorney. Filed herewith.  31(a) Certification of principal executive officer pursuant ...
+6. [BM25] score=0.0154 [p.19] 10k.pdf (chunk 100)
+   Exhibit  Number  Description Location  13 2025 Annual Report to Shareholders. Filed herewith.  19(a)...
+7. [BM25] score=0.0152 [p.18] 10k.pdf (chunk 99)
+   Addendum thereto dated April 20, 1994, and Amendment 2008-1  Incorporated by reference to Exhibit 10...
+8. [Vector] score=0.0152 [p.7] 10k.pdf (chunk 57)
+   acquisition.  Future Legislation or Regulation  Economic, market and political conditions during the...
+9. [BM25] score=0.0149 [p.18] 10k.pdf (chunk 98)
+   year ended December 31, 2018.  Amendment to Wachovia Corporation Savings Restoration Plan, effective...
+10. [BM25] score=0.0147 [p.18] 10k.pdf (chunk 97)
+   Plan.  Incorporated by reference to Exhibit 10(b) to Wachovia Corporation’s Current Report on Form 8...
+11. [BM25] score=0.0145 [p.18] 10k.pdf (chunk 96)
+   Exhibit  Number  Description Location  Amendment to Elective Deferral Plan, effective June 21, 2013....
+12. [Vector] score=0.0145 [p.6] 10k.pdf (chunk 51)
+   on deposits. The policies of the FRB may have a material effect  on our business, results of operati...
+13. [BM25] score=0.0143 [p.17] 10k.pdf (chunk 95)
+   Incorporated by reference to Exhibit 10(d) to the Company’s Quarterly Report on Form 10-Q for the qu...
+14. [Vector] score=0.0143 [p.3] 10k.pdf (chunk 21)
+   the consent order. The remaining provisions of the consent order  are still in place.  Formal Agreem...
+
+--- Retriever Contribution Analysis ---
+Positions where BM25 contributed: 10
+Positions where Vector contributed: 4
+Positions with both retrievers: 0
